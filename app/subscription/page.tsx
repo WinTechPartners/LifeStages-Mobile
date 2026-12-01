@@ -9,7 +9,6 @@ import { PRODUCT_IDS } from "@/lib/native-iap"
 function SubscriptionContent() {
   const router = useRouter()
   const {
-    canStartTrial,
     tier,
     ownerAccess,
     isTrialActive,
@@ -55,7 +54,7 @@ function SubscriptionContent() {
     : "$4.17"
 
   const premiumFeatures = [
-    { name: canStartTrial ? "7-day FREE trial" : "Personalized for your life", icon: "celebration", highlight: true },
+    { name: "Personalized for your life", icon: "celebration", highlight: true },
     { name: "Personalized Stories", icon: "auto_stories", highlight: false },
     { name: "Inspiring Poetry & Hymns", icon: "edit_note", highlight: false },
     { name: "Visual Imagery & Symbols", icon: "image", highlight: false },
@@ -178,7 +177,7 @@ function SubscriptionContent() {
             <div className="flex justify-center mt-4">
               <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-green-500/20 border border-green-500/30 text-green-400 text-sm font-semibold">
                 <span className="material-symbols-outlined !text-lg">check_circle</span>
-                {canStartTrial ? "7-Day Trial of Premium Personalization" : "Premium Personalization"}
+                Premium Personalization
               </span>
             </div>
           </div>
@@ -290,7 +289,7 @@ function SubscriptionContent() {
               </div>
             </Card>
 
-            {!canStartTrial && !(selectedPlan === "annual" ? yearlyProduct : monthlyProduct) && (
+            {!(selectedPlan === "annual" ? yearlyProduct : monthlyProduct) && (
               <p role="status" className="text-sm text-amber-200">Apple has not loaded this plan yet. Tap Subscribe with Apple to retry.</p>
             )}
 
@@ -300,7 +299,7 @@ function SubscriptionContent() {
               disabled={purchasing}
               className="w-full py-4 bg-gradient-to-r from-amber-400 via-orange-500 to-amber-400 text-gray-900 rounded-xl font-bold text-lg shadow-xl active:scale-[0.98] transition-transform disabled:opacity-60"
             >
-              {purchasing ? "Processing..." : canStartTrial ? "Start FREE 7-Day Trial" : "Subscribe with Apple"}
+              {purchasing ? "Processing..." : "Subscribe with Apple"}
             </button>
 
             <div className="flex items-center justify-center gap-4 text-xs">
@@ -317,7 +316,7 @@ function SubscriptionContent() {
               </span>
               <span className="flex items-center gap-1">
                 <span className="material-symbols-outlined text-sm">check_circle</span>
-                {canStartTrial ? "No charge for 7 days" : "Apple confirms the price before purchase"}
+                Apple confirms the price before purchase
               </span>
             </div>
 
@@ -371,7 +370,7 @@ function SubscriptionContent() {
               </span>
               <span className="flex items-center gap-1">
                 <span className="material-symbols-outlined text-sm">verified</span>
-                {canStartTrial ? "Secure checkout" : "Verified by Apple"}
+                Verified by Apple
               </span>
             </div>
           </div>

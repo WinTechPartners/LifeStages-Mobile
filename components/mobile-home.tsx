@@ -21,7 +21,7 @@ export default function MobileHome() {
   const router = useRouter()
   const searchParams = useSearchParams()
   const { devotional, userName, isLoading, loadingStates, generateDevotional } = useDevotional()
-  const { canAccessPremium, canStartTrial } = useSubscription()
+  const { canAccessPremium } = useSubscription()
   const { t, language } = useLanguage()
   const { hasChurch, church, lastSermon, thisSermon, logo, showSermonRow, isLoading: churchLoading } = useChurch()
   const [hasGenerated, setHasGenerated] = useState(false)
@@ -392,12 +392,12 @@ export default function MobileHome() {
                   onClick={() => { hapticTap(); router.push("/subscription") }}
                   className="w-full py-4 bg-gradient-to-r from-amber-400 via-orange-500 to-amber-400 text-gray-900 rounded-xl font-bold text-lg shadow-xl active:scale-[0.98] transition-transform animate-pulse hover:animate-none"
                 >
-                  {canStartTrial ? "Try Personalization Free for 7 Days" : "Make It Personal with Premium"}
+                  Make It Personal with Premium
                 </button>
                 <div className="flex items-center justify-center gap-4 mt-3">
                   <span className="flex items-center gap-1 text-xs text-green-400">
                     <span className="material-symbols-outlined text-sm">check_circle</span>
-                    {canStartTrial ? "Free for 7 days" : "Choose monthly or yearly"}
+                    Choose monthly or yearly
                   </span>
                   <span className="flex items-center gap-1 text-xs text-green-400">
                     <span className="material-symbols-outlined text-sm">check_circle</span>

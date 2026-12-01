@@ -57,12 +57,6 @@ export default function TermsPage() {
           <li>Yearly: $45/year (25% savings)</li>
         </ul>
         
-        <h3 className="text-base font-semibold mt-4 mb-2">Free Trial</h3>
-        <p>
-          New users may receive a 7-day free trial of Premium features. After the trial, 
-          you will need to subscribe to continue accessing Premium features.
-        </p>
-
         <h3 className="text-base font-semibold mt-4 mb-2">Billing</h3>
         <p>
           Subscriptions are processed through Apple App Store or Google Play Store. 

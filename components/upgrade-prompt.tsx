@@ -28,7 +28,7 @@ export function UpgradePrompt({ feature }: UpgradePromptProps) {
               onClick={startTrial}
               className="w-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700"
             >
-              Start 7-Day Free Trial
+              Make It Yours
             </Button>
             <div className="text-xs text-gray-500">Then $4.99/month or $49.99/year</div>
           </div>
